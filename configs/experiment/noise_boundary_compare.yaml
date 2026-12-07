@@ -1,0 +1,22 @@
+# @package _global_
+defaults:
+  - override /output: sweep_compact
+  - override /analysis: classification
+
+model:
+  radius_mode: "fixed_outer_radius"
+  r_r: 1.0
+  r_o: 1.0
+  r_a: 14.0
+  delta_r_o: null
+  delta_r_a: null
+
+experiment:
+  name: "noise_boundary_compare"
+  kind: "noise_compare"
+  r_o_values: [1.00, 1.25, 1.50, 1.75, 2.00, 2.25, 2.50, 2.75, 3.00, 3.25, 3.50, 3.75, 4.00]
+  steps: 5000
+  num_seeds: 30
+  samplers:
+    - "tangent_azimuth_signed_gaussian"
+    - "tangent_2d_gaussian"

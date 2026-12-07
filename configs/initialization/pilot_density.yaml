@@ -1,0 +1,6 @@
+method: "solid_sphere"
+sphere_radius: 2.5
+candidate_radii: [2.5, 3.0, 5.0]
+max_attempts: 1000
+coincidence_tol: 1.0e-10
+frozen: false

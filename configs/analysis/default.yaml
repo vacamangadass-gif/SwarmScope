@@ -1,0 +1,19 @@
+diagnostic_radius: 2.0
+steady_window_steps: 1000
+turnover_lag_steps: 100
+turnover_knn: 6
+fragmentation_threshold_frac: 0.5
+stability:
+  eps_P: 0.10
+  eps_M: 0.10
+  eps_Rg: 0.15
+  eps_L: 0.05
+classification:
+  P_high: 0.70
+  P_low: 0.35
+  M_high: 0.65
+  M_low: 0.35
+  P_highly_parallel: 0.90
+  turnover_highly_parallel_max: 0.15
+  Rg_cv_highly_parallel_max: 0.05
+  frozen: false

@@ -1,0 +1,5 @@
+storage_policy: "sweep_compact"
+metric_stride: 1
+snapshot_interval_steps: 1000
+save_trajectories: false
+compress_npz: true

@@ -1,0 +1,24 @@
+# Calibrated and frozen after Gate 3 Phase 1 coarse sweep (245 runs):
+# - 95th-percentile non-fragmented stability deltas: delta_P=0.036, delta_M=0.070, rel_delta_Rg=0.048, delta_L=0.000
+# - Torus M_win in [0.64, 0.73] vs transitional [0.39, 0.49] -> M_high=0.60
+# - Dynamic parallel (4, 8..15) turnover in [0.066, 0.100], Rg_cv in [0.004, 0.026]
+#   vs highly parallel (12..15, 0..15) turnover in [0.031, 0.056], Rg_cv in [0.0006, 0.0035]
+diagnostic_radius: 2.0
+steady_window_steps: 1000
+turnover_lag_steps: 100
+turnover_knn: 6
+fragmentation_threshold_frac: 0.5
+stability:
+  eps_P: 0.10
+  eps_M: 0.10
+  eps_Rg: 0.15
+  eps_L: 0.05
+classification:
+  P_high: 0.70
+  P_low: 0.35
+  M_high: 0.60
+  M_low: 0.35
+  P_highly_parallel: 0.90
+  turnover_highly_parallel_max: 0.065
+  Rg_cv_highly_parallel_max: 0.006
+  frozen: true

@@ -1,0 +1,5 @@
+name: "jax"
+precision: "float64"
+device: "auto"
+vmap_batch_size: 30
+checkpoint_stride: 1000

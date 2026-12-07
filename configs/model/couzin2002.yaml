@@ -1,0 +1,20 @@
+name: couzin2002
+N: 100
+radius_mode: "zone_width"
+r_r: 1.0
+delta_r_o: 2.0
+delta_r_a: 11.0
+r_o: null
+r_a: null
+alpha: 270.0
+speed: 3.0
+dt: 0.1
+theta: 40.0
+sigma: 0.05
+noise_sampler: "tangent_azimuth_signed_gaussian"
+units:
+  length_unit: "units"
+  length_scale: 1.0
+  time_unit: "s"
+  angle_unit: "deg"
+  noise_unit: "rad"

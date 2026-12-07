@@ -1,0 +1,25 @@
+# @package _global_
+defaults:
+  - override /output: sweep_compact
+  - override /analysis: classification
+
+model:
+  radius_mode: "fixed_outer_radius"
+  r_r: 1.0
+  r_o: 1.0
+  r_a: 14.0
+  delta_r_o: null
+  delta_r_a: null
+
+experiment:
+  name: "fig4_path_controls"
+  kind: "path_controls"
+  r_o_min: 1.00
+  r_o_max: 4.00
+  r_o_step: 0.25
+  steps_per_segment: 2000
+  dwell_steps_per_segment: 4000
+  num_paths: 15
+  num_seeds: 15
+  steps: 2000
+  steady_tail_steps: 500

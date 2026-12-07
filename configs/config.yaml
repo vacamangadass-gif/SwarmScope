@@ -1,0 +1,13 @@
+defaults:
+  - model: couzin2002
+  - initialization: couzin2002_sphere
+  - backend: numpy
+  - analysis: default
+  - output: representative
+  - experiment: fig3_pilot
+  - _self_
+
+run_id: null
+pair_id: null
+master_seed: 0
+output_dir: outputs

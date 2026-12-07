@@ -1,0 +1,5 @@
+name: "numpy"
+precision: "float64"
+device: "cpu"
+vmap_batch_size: 1
+checkpoint_stride: 1000

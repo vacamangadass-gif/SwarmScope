@@ -1,0 +1,5 @@
+storage_policy: "representative_full"
+metric_stride: 1
+snapshot_interval_steps: 100
+save_trajectories: true
+compress_npz: true
