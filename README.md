@@ -83,6 +83,7 @@ SwarmScope reproduces and forks the visual language of Couzin et al. (2002) (*J.
   - `plots.py`: Time series, torus radial density, parallel rearrangement, Fig. 3 heatmaps, Fig. 4 hysteresis, and noise comparison plots
   - `pyvista_viewer.py` & `replay.py`: Headless VTK/PyVista 3D snapshots, live perception-zone views, canonical Fig. 3(A–D) plates, and run replays
 - `tests/`: Automated unit, geometry, symmetry, consistency, checkpoint, visualization, report refactor, and CLI tests
+- web/:Web interaction unit
 
 ## Scientific & Implementation Note
 
